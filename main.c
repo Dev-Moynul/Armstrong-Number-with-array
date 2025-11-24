@@ -19,8 +19,8 @@ int main()
         sum +=pow(digits[i],count);
     }
     if (sum==num)
-        printf("%d is a Armstrong number.\n",num);
+        printf("%d is an Armstrong number.\n",num);
     else
-         printf("%d is not Armstrong number.\n",num);
+         printf("%d is Not an Armstrong number.\n",num);
     return 0;
 }
