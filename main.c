@@ -14,5 +14,13 @@ int main()
         temp /=10;
         count ++;
     }
+    for(i=0;i<count;i++)
+    {
+        sum +=pow(digits[i],count);
+    }
+    if (sum==num)
+        printf("%d is a Armstrong number.\n",num);
+    else
+         printf("%d is not Armstrong number.\n",num);
     return 0;
 }
